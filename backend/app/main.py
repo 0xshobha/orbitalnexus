@@ -82,8 +82,6 @@ async def health_check():
     """Health check endpoint — confirms the backend is running."""
     from app.ai.gemini_service import is_ai_available
 
-import utils.transport
-import utils.session
     return {
         "status": "ok",
         "project": "orbital-nexus",
